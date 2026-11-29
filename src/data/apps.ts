@@ -7,6 +7,12 @@ export type App = {
 
 export const apps: App[] = [
   {
+    title: 'たまゆら',
+    description: 'いくつかの質問に答えると、いまの気分に合う、まだ知らない一曲を紹介します。ジャケットを押すと試聴できます。',
+    url: 'https://tamayura-theta.vercel.app',
+    thumbnail: '/projects/tamayura/og-image.png',
+  },
+  {
     title: 'Visual Pomodoro',
     description: '残り時間が目で見て分かる、集中のためのシンプルなタイマー。',
     url: 'https://pomodoro-timer-teal-one.vercel.app',

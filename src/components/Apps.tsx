@@ -1,4 +1,5 @@
 import { apps } from '../data/apps';
+import { ChevronRight, Smartphone } from 'lucide-react';
 import { SideColumn } from './Side';
 
 // 「ドラムのほかの活動」の右側：作ったアプリ
@@ -39,5 +40,17 @@ export const Apps = () => (
         );
       })}
     </div>
+    {/* 2026-11-29 追加：ホーム画面に追加して、アプリのように使う方法のページへ */}
+    <a
+      href="/home-screen/"
+      className="mt-4 flex items-center gap-4 rounded-[1.5rem] border border-line p-4 transition-colors hover:bg-panel sm:p-5"
+    >
+      <Smartphone className="size-7 shrink-0" aria-hidden />
+      <span className="flex-1">
+        <span className="block font-bold">iPhoneのアプリのように使う方法</span>
+        <span className="mt-0.5 block text-sm text-muted">ホーム画面に追加すると、アドレスバーの出ない画面で使えます。</span>
+      </span>
+      <ChevronRight className="size-5 shrink-0" aria-hidden />
+    </a>
   </SideColumn>
 );
