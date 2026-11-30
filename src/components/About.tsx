@@ -59,7 +59,10 @@ export const About = () => (
                 <li key={s.title} className="relative w-fit max-w-full rounded-2xl bg-raised px-4 py-2.5">
                   {/* しっぽは全部の吹き出しに付ける。先の高さは、アイコン（36px）の縦の真ん中＝上から18px（2026-11-30 社長の要望） */}
                   <span aria-hidden className="absolute top-3 -left-2 h-3 w-2.5 bg-raised [clip-path:polygon(0_50%,100%_0,100%_100%)]" />
-                  <p className="relative font-medium">{s.title}</p>
+                  <p className="relative flex items-center gap-2 font-medium">
+                    <s.icon className="size-4 shrink-0 text-muted" aria-hidden />
+                    {s.title}
+                  </p>
                   <p className="relative text-sm leading-relaxed text-muted">{s.note}</p>
                 </li>
               ))}
