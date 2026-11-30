@@ -64,9 +64,10 @@ export const About = () => (
 
         <div>
           <h3 className="mb-3 text-lg font-bold">実績</h3>
-          <ul className="space-y-3">
+          {/* 1件ずつ区切って見せる（2026-11-30 社長の要望。「できること」と同じパネル＋区切り線） */}
+          <ul className="divide-y divide-line/60 rounded-xl bg-panel">
             {achievements.map((a) => (
-              <li key={a.title}>
+              <li key={a.title} className="px-6 py-4">
                 {a.url ? (
                   <ExternalLink href={a.url} className="font-medium">
                     {a.title}
@@ -74,9 +75,9 @@ export const About = () => (
                 ) : (
                   <p className="font-medium">{a.title}</p>
                 )}
-                <p className="text-sm text-muted">{a.note}</p>
+                <p className="mt-1 text-sm leading-relaxed text-muted">{a.note}</p>
                 {a.links && (
-                  <p className="mt-0.5 flex flex-wrap gap-x-4 text-sm">
+                  <p className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                     {a.links.map((l) => (
                       <ExternalLink key={l.url} href={l.url}>
                         {l.label}
