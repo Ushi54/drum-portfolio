@@ -51,15 +51,15 @@ export const About = () => (
       <div className="space-y-10">
         <div>
           <h3 className="mb-3 text-lg font-bold">できること</h3>
-          {/* LINEの吹き出しのように1つずつ並べる（2026-11-30 社長の要望）。左にアイコン */}
+          {/* LINEの吹き出しのように1つずつ並べる（2026-11-30 社長の要望）。左にアイコン。色は一段明るい raised（同日） */}
           <div className="flex items-start gap-3">
             <img src={avatarUrl} alt="" aria-hidden className="mt-0.5 size-9 shrink-0 rounded-full border border-line object-cover" />
             <ul className="min-w-0 flex-1 space-y-2.5">
               {services.map((s, i) => (
-                <li key={s.title} className={`relative w-fit max-w-full rounded-2xl bg-panel px-4 py-2.5 ${i === 0 ? 'rounded-tl-none' : ''}`}>
+                <li key={s.title} className={`relative w-fit max-w-full rounded-2xl bg-raised px-4 py-2.5 ${i === 0 ? 'rounded-tl-none' : ''}`}>
                   {/* LINEと同じく、しっぽは最初の吹き出しだけ（左上からアイコンの方へ） */}
                   {i === 0 && (
-                    <span aria-hidden className="absolute top-0 -left-2 h-3 w-2.5 bg-panel [clip-path:polygon(0_0,100%_0,100%_100%)]" />
+                    <span aria-hidden className="absolute top-0 -left-2 h-3 w-2.5 bg-raised [clip-path:polygon(0_0,100%_0,100%_100%)]" />
                   )}
                   <p className="relative font-medium">{s.title}</p>
                   <p className="relative text-sm leading-relaxed text-muted">{s.note}</p>
