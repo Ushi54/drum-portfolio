@@ -1,5 +1,3 @@
-import { Drum, Headphones, MicVocal, Users, type LucideIcon } from 'lucide-react';
-
 export const avatarUrl =
   'https://ugc.production.linktr.ee/fb5396ce-df03-4e1d-baac-b481b681f767_IMG-0483.jpeg?io=true&size=avatar-v3_0';
 
@@ -10,12 +8,11 @@ export const bio = [
 ];
 
 // できること（依頼の窓口）。2026-11-18 「得意なこと」の代わりに追加
-// icon は見出しの左に出すアイコン（2026-11-30 社長の要望）
-export const services: { title: string; note: string; icon: LucideIcon }[] = [
-  { title: 'ライブのサポート', note: '歌い手さんのバックバンドなど。楽譜がなくても耳コピで対応', icon: MicVocal },
-  { title: 'レコーディング', note: '電子ドラムで録音して、音声やMIDIのデータで納品', icon: Headphones },
-  { title: 'コラボ・バンドカバーへの参加', note: '歌い手さんや演奏者とのカバー動画', icon: Users },
-  { title: 'ドラムカバー・叩いてみた', note: 'ボカロ、ロック、アニソンを中心に、撮影から編集まで', icon: Drum },
+export const services = [
+  { title: 'ライブのサポート', note: '歌い手さんのバックバンドなど。楽譜がなくても耳コピで対応' },
+  { title: 'レコーディング', note: '電子ドラムで録音して、音声やMIDIのデータで納品' },
+  { title: 'コラボ・バンドカバーへの参加', note: '歌い手さんや演奏者とのカバー動画' },
+  { title: 'ドラムカバー・叩いてみた', note: 'ボカロ、ロック、アニソンを中心に、撮影から編集まで' },
 ];
 
 // 実績（うっしーに聞いた内容と、foriio の作品一覧から）。url は実績を見られるページ、links は1つの実績に動画が複数ある時

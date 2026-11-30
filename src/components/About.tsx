@@ -51,23 +51,21 @@ export const About = () => (
       <div className="space-y-10">
         <div>
           <h3 className="mb-3 text-lg font-bold">できること</h3>
-          {/* LINEの吹き出しのように1つずつ並べる（2026-11-30 社長の要望）。左にアイコン。色は一段明るい raised（同日） */}
-          <div className="flex items-start gap-3">
-            <img src={avatarUrl} alt="" aria-hidden className="size-9 shrink-0 rounded-full border border-line object-cover" />
-            <ul className="min-w-0 flex-1 space-y-2.5">
-              {services.map((s) => (
-                <li key={s.title} className="relative w-fit max-w-full rounded-2xl bg-raised px-4 py-2.5">
-                  {/* しっぽは全部の吹き出しに付ける。先の高さは、アイコン（36px）の縦の真ん中＝上から18px（2026-11-30 社長の要望） */}
+          {/* LINEの吹き出しのように1つずつ並べる（2026-11-30 社長の要望）。色は一段明るい raised（同日）
+              うっしーのアイコンは、最初だけでなく全部の吹き出しに付ける（2026-11-30 社長の要望） */}
+          <ul className="space-y-2.5">
+            {services.map((s) => (
+              <li key={s.title} className="flex items-start gap-3">
+                <img src={avatarUrl} alt="" aria-hidden className="size-9 shrink-0 rounded-full border border-line object-cover" />
+                <div className="relative w-fit max-w-full min-w-0 rounded-2xl bg-raised px-4 py-2.5">
+                  {/* しっぽの先の高さは、アイコン（36px）の縦の真ん中＝上から18px（2026-11-30 社長の要望） */}
                   <span aria-hidden className="absolute top-3 -left-2 h-3 w-2.5 bg-raised [clip-path:polygon(0_50%,100%_0,100%_100%)]" />
-                  <p className="relative flex items-center gap-2 font-medium">
-                    <s.icon className="size-4 shrink-0 text-muted" aria-hidden />
-                    {s.title}
-                  </p>
+                  <p className="relative font-medium">{s.title}</p>
                   <p className="relative text-sm leading-relaxed text-muted">{s.note}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+                </div>
+              </li>
+            ))}
+          </ul>
           <p className="mt-3 text-sm text-muted">ご依頼・ご相談は、ページ下のメールからどうぞ。</p>
         </div>
 
