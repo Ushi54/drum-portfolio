@@ -26,7 +26,7 @@ export const apps: App[] = [
   },
   {
     title: 'ACCEL',
-    description: 'テンポが自動で上がっていく、ドラマーのためのメトロノーム。変拍子とポリリズムにも対応しています。',
+    description: 'テンポが自動で上がっていくメトロノーム。変拍子とポリリズム、裏拍にも対応しています。',
     url: 'https://accel-tempo.vercel.app',
     thumbnail: '/projects/accel/og-image.png',
   },
